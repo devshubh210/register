@@ -1,0 +1,11 @@
+{
+  "owner": {
+    "username": "devshubh210"
+  },
+  "records": {
+    "URL": "https://website.codershubh.workers.dev"
+  },
+  "redirect_config": {
+    "redirect_paths": true
+  }
+}
